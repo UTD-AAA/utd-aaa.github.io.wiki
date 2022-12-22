@@ -7,7 +7,7 @@
 * [Demo]
 
 [overview]: https://github.com/UTD-AAA/utd-aaa.github.io/wiki/Overview
-[demo]: https://utd-aaa.github.io/
+[demo](https://external.ink?to=///utd-aaa.github.io/)
 
 
 # [Installation][installation]
