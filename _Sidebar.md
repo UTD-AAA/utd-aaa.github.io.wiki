@@ -4,7 +4,7 @@
 
 * Overview
 * Tech Stack
-* [demo](https://external.ink?to=/utd-aaa.github.io/)
+* <a href="https://utd-aaa.github.io/" target="_blank">Demo</a>
 
 [overview]: https://github.com/UTD-AAA/utd-aaa.github.io/wiki/Overview
 
