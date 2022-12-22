@@ -4,10 +4,9 @@
 
 * Overview
 * Tech Stack
-* [Demo]
+* [demo](https://external.ink?to=/utd-aaa.github.io/)
 
 [overview]: https://github.com/UTD-AAA/utd-aaa.github.io/wiki/Overview
-[demo](https://external.ink?to=///utd-aaa.github.io/)
 
 
 # [Installation][installation]
